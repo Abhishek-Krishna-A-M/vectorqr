@@ -102,7 +102,7 @@ export default function App() {
           <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
             <i className="ph ph-qr-code" style={{ fontSize: 22, color: '#6366f1' }}></i>
             <span style={{ fontWeight: 700, fontSize: 17, color: '#0f172a', letterSpacing: '-0.02em' }}>
-              QR Studio
+              VectorQR
             </span>
           </div>
           <span style={{ fontSize: 13, color: '#94a3b8' }}>
@@ -280,7 +280,7 @@ export default function App() {
       </main>
 
       <footer className="footer">
-        QR Studio &mdash; open source, no tracking, runs in your browser.
+        VectorQR &mdash; open source, no tracking, runs in your browser.
       </footer>
     </div>
   )

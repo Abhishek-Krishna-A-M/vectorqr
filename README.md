@@ -1,4 +1,4 @@
-# QR Studio
+# VectorQR
 
 A modern QR code generator with customizable styles, colors, and logo support. Built with React and Vite.
 
