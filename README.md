@@ -4,12 +4,14 @@ A modern QR code generator with customizable styles, colors, and logo support. B
 
 ## Features
 
-- **Live preview** — QR code updates in real-time as you type
-- **6 dot styles** — Dots, Square, Rounded, Extra Rounded, Classy, Smooth
-- **Custom colors** — foreground and background color pickers
-- **Center logo** — upload any image to embed in the QR center with adjustable size
-- **Quiet zone** — configurable margin around the QR code
-- **Export** — download as PNG or SVG
+- **Split workspace.** Customization on the left, live preview and download on the right
+- **Live preview.** The code redraws as you type
+- **6 dot styles.** Dots, Square, Rounded, Extra, Classy, Smooth
+- **Custom colors.** Solid or linear gradient fill, plus a background color
+- **Contrast check.** Warns you when the foreground and background are too close to scan
+- **Center logo.** Upload any image, with adjustable size
+- **Quiet zone.** Border width as a percentage of the code
+- **Export.** PNG, SVG, or JPEG at 512 to 4096 px, named after the URL you entered
 
 ## Getting Started
 
