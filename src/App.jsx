@@ -251,11 +251,17 @@ export default function App() {
     <div className="app">
       <header className="site-header">
         <div className="header-inner">
-          <div className="brand">
+          <a
+            className="brand"
+            href="https://github.com/Abhishek-Krishna-A-M/vectorqr"
+            target="_blank"
+            rel="noopener noreferrer"
+            title="View VectorQR on GitHub"
+          >
             <i className="ph ph-qr-code" aria-hidden="true" />
             <span className="brand-name">VectorQR</span>
             <span className="tagline">Make QR codes that stand out</span>
-          </div>
+          </a>
         </div>
       </header>
 
@@ -521,6 +527,17 @@ export default function App() {
 
       <footer className="footer">
         <p>VectorQR - open source, no tracking, runs in your browser.</p>
+        <div className="footer-credits">
+          <a
+            className="powered-by"
+            href="https://webernyx.in"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span>Powered by</span>
+            <img src="/webernyx-violet-horizontal.png" alt="Webernyx" />
+          </a>
+        </div>
       </footer>
     </div>
   )

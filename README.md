@@ -2,6 +2,10 @@
 
 A modern QR code generator with customizable styles, colors, and logo support. Built with React and Vite.
 
+## Why does this exist?
+
+A dev (that's me) got fed up with QR generators that were bad, full of ads, paywalled, or otherwise painful to use. So he built one for himself — and for anyone else who just wants something clean.
+
 ## Features
 
 - **Split workspace.** Customization on the left, live preview and download on the right
